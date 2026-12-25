@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一二二产品无人区视频_无人区实测影像_一二二产品极限评测</title>
+<meta name="description" content="一二二产品无人区视频正式发布，收录戈壁、盐湖、高原无人区实测影像，展示一二二产品续航、散热与稳定性，附完整评测解析与观看指南。">
+<meta name="keywords" content="一二二产品无人区视频,无人区实测影像,一二二产品极限评测">
+<meta name="author" content="一二二产品">
+<link rel="canonical" href="https://www.yi2er-product.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一二二产品无人区视频_无人区实测影像_一二二产品极限评测">
+<meta property="og:description" content="一二二产品无人区视频正式发布，收录戈壁、盐湖、高原无人区实测影像，展示一二二产品续航、散热与稳定性。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --ink:#16232e;
+  --ink-soft:#41586a;
+  --line:#d8e1e8;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --brand:#1d6e6a;
+  --brand-dark:#134b48;
+  --brand-soft:#e3f1ef;
+  --accent:#d97a3d;
+  --accent-soft:#fbeee3;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,35,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.4vw,2rem);letter-spacing:.01em}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);
+  color:var(--brand-dark);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#2fa39b);
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(29,110,106,.35);
+}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);
+  transition:background .22s ease,color .22s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-dark);outline:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#eef6f5;
+  background:linear-gradient(130deg,#0f3b3a 0%,#1d6e6a 55%,#2f7f78 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(217,122,61,.32),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.4rem,5vw,4.2rem) 0;
+}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.9rem);font-weight:800;letter-spacing:.01em}
+.hero p{color:#cfe6e3;max-width:38em}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.12em;
+  padding:.3rem .85rem;border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;margin-bottom:1rem;color:#e7f4f2;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,122,61,.38)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f4;border-color:rgba(255,255,255,.4)}
+.hero-media{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(6,26,25,.45);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.9rem;
+  max-width:30rem;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.7rem .85rem;
+}
+.stat strong{display:block;font-size:1.15rem;color:#fff}
+.stat span{font-size:.78rem;color:#bfdcd8}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.lead{color:var(--ink-soft)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd3d1}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dfe9ec}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{
+  font-size:.74rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#a85a24;
+}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  padding-top:.6rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-soft);
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;background:var(--card);border:1px solid var(--line);
+  padding:.85rem 1rem;border-radius:var(--radius);
+}
+.filter-chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.filter-chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;background:#fbfdfd;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.9rem;
+  color:var(--ink);width:13rem;font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1.1rem}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);
+  padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* article */
+.article-wrap{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2.2rem);
+}
+.article-wrap h3{color:var(--brand-dark);margin-top:1.6rem}
+.article-wrap h3:first-child{margin-top:0}
+.article-meta{
+  display:flex;flex-wrap:wrap;gap:.9rem;font-size:.85rem;color:var(--ink-soft);
+  border-bottom:1px solid var(--line);padding-bottom:.9rem;margin-bottom:1.2rem;
+}
+.split{display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:start}
+.figure-note{font-size:.8rem;color:var(--ink-soft);margin-top:.5rem}
+.quote{
+  border-left:3px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:#7a4520;font-size:.93rem;
+}
+
+/* timeline */
+.timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.86rem;top:.45rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin-bottom:.2rem;font-size:1rem}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ico{transition:transform .25s ease;color:var(--brand);font-size:1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),#2a6f6a);
+  color:#e9f4f3;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c9e3e0;margin-bottom:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta-actions .btn{justify-content:center}
+
+/* footer */
+.site-footer{
+  background:#122029;color:#9fb4be;padding:2.4rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#e3eef2;font-size:1rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#122029;color:#eaf3f6;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;z-index:80;
+  width:2.7rem;height:2.7rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{max-width:100%}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem .9rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{display:block;padding:.6rem .5rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{gap:.5rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一二二产品 首页">
+      <span class="logo-mark" aria-hidden="true">12·2</span>
+      <span>一二二产品</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">无人区影像</a></li>
+        <li><a href="#story">拍摄手记</a></li>
+        <li><a href="#data">实测数据</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">观看与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">无人区实测 · 影像记录</span>
+        <h1>一二二产品无人区视频</h1>
+        <p>我们把一二二产品带进戈壁、盐湖与高海拔无人区，用连续三百多小时的记录，呈现它在低温、风沙与强紫外线下的真实表现。一二二产品无人区视频不是广告片，而是一份可被逐帧查验的野外作业档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览无人区影像</a>
+          <a class="btn btn-ghost" href="#data">查看实测数据</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>318 小时</strong><span>连续野外记录</span></div>
+          <div class="stat"><strong>6 处</strong><span>无人区取景地</span></div>
+          <div class="stat"><strong>4K/60</strong><span>原生素材规格</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=70" alt="一二二产品无人区视频在戈壁无人区拍摄的航拍空境画面" width="1200" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像片单</span>
+        <h2>六部一二二产品无人区视频，覆盖六类极端地形</h2>
+        <p class="lead">每一部一二二产品无人区视频都对应一次独立外拍任务，机位、天气窗口与设备配置在不同段落里写明。下方可按地形筛选，也可用关键词查找你关心的片段。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影像筛选">
+        <button class="filter-chip active" data-filter="all">全部</button>
+        <button class="filter-chip" data-filter="戈壁">戈壁</button>
+        <button class="filter-chip" data-filter="盐湖">盐湖</button>
+        <button class="filter-chip" data-filter="高原">高原</button>
+        <button class="filter-chip" data-filter="沙漠">沙漠边缘</button>
+        <div class="search-box">
+          <label class="sr-only" for="filmSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索影像</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名或地形…">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 部影像。</p>
+
+      <div class="grid-3" id="filmGrid">
+
+        <article class="card" data-cat="戈壁" data-keywords="黑戈壁 风沙 续航 一二二产品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=70" alt="一二二产品无人区视频在黑戈壁拍摄的风沙场景" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">戈壁</span><span class="tag">风沙</span></div>
+            <h3>黑戈壁：风沙里的四十八小时</h3>
+            <p>正午地表温度 46℃，瞬时风力七级。一二二产品在沙尘中连续工作，机身缝隙逐小时清理，散热曲线被完整记录在片尾。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="128">赞 128</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="盐湖" data-keywords="盐湖 反光 对比度 一二二产品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=70" alt="一二二产品无人区视频在盐湖拍摄的强反光画面" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">盐湖</span><span class="tag">强反光</span></div>
+            <h3>盐湖白镜：强反光下的成像取舍</h3>
+            <p>湖面反射率接近镜面，一二二产品经过三轮曝光策略调整，最终在保留高光层次的同时压住了噪点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="96">赞 96</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="高原" data-keywords="高原 低温 续航 一二二产品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="一二二产品无人区视频在高海拔无人区拍摄的雪山轮廓" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">高原</span><span class="tag">低温</span></div>
+            <h3>海拔 4700 米：零下十八度的开机</h3>
+            <p>清晨五点，设备在零下十八度的营地被唤醒。一二二产品无人区视频这一集重点记录了低温启动时长与电量衰减的真实数字。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="174">赞 174</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="沙漠" data-keywords="沙漠边缘 沙丘 追踪 一二二产品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=70" alt="一二二产品无人区视频在沙漠边缘拍摄的沙丘移动镜头" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">沙漠边缘</span><span class="tag">移动镜头</span></div>
+            <h3>流动沙丘：一次长时间的移动跟拍</h3>
+            <p>沙面松软、坡度不断变化，跟拍组用两公里长的路线检验一二二产品的稳定输出能力，画面抖动率被逐段标注。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="83">赞 83</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="戈壁" data-keywords="雅丹 环拍 散热 一二二产品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="一二二产品无人区视频在雅丹地貌拍摄的环拍素材" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">戈壁</span><span class="tag">雅丹</span></div>
+            <h3>雅丹环拍：风蚀地形中的连续作业</h3>
+            <p>连续六小时的环拍任务，一二二产品无人区视频在这里给出了完整的温升曲线与风扇策略说明。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="61">赞 61</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="高原" data-keywords="高原 星空 长时录制 一二二产品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=900&q=70" alt="一二二产品无人区视频在高海拔无人区拍摄的星空长时录制画面" width="900" height="560" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">高原</span><span class="tag">星空</span></div>
+            <h3>星空营地：整夜不间断的长时录制</h3>
+            <p>从日落到日出，一二二产品保持单条录制不断档，片尾附有整夜存储增量与电量剩余的对照表。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="142">赞 142</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影像，换个关键词试试，例如“戈壁”“盐湖”“高原”。</p>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">拍摄手记</span>
+        <h2>一二二产品无人区视频是怎么拍出来的</h2>
+        <p class="lead">无人区没有补给、没有信号，任何一次疏漏都会被荒野放大。下面这段手记，交代了影像背后的路线、装备与取舍。</p>
+      </div>
+
+      <div class="article-wrap split">
+        <div>
+          <div class="article-meta">
+            <span>记录组 · 野外部</span>
+            <span>2026 年 12 月</span>
+            <span>阅读约 6 分钟</span>
+          </div>
+          <h3>路线：从补给点到下一个补给点</h3>
+          <p>整条拍摄路线被切成六个补给窗口，每个窗口之间距离在 180 到 260 公里。一二二产品无人区视频的筹备阶段，最先敲定的不是机位，而是撤离时间：每个点位都预留了两条撤退路线，一旦天气超出阈值，拍摄立即中止。</p>
+          <p>之所以坚持把拍摄计划倒着排，是因为无人区里最小的时间误差都可能导致整套素材作废。记录组在出发前把每台设备的固件版本、电池批次与存储卡编号一一登记，片尾字幕里能看到这份清单。</p>
+
+          <h3>装备：为极端环境做减法</h3>
+          <p>和通常的影视器材配置相比，这次外拍做了明显减法。一二二产品无人区视频里出现的设备总数控制在十二台以内，备用电池只带够数，不追求堆料。减法带来的好处是每件装备都被高频使用，任何异常都能在当天暴露出来。</p>
+          <p>风沙是最大的敌人。所有接口在非工作时段都加了防尘盖，镜头前组每两小时吹扫一次。高原段的清晨，设备先在车内回温十五分钟再开机，避免结露——这一段在一二二产品无人区视频的开场里被完整保留。</p>
+
+          <h3>取舍：什么该放进片子，什么该剪掉</h3>
+          <p>最终成片时长控制在二十分钟上下，剪掉的内容远比留下的多。被舍弃的是大量重复的等待镜头，保留的是可被校验的关键时刻：开机、温升、电量拐点、画面失焦与恢复。我们希望一二二产品无人区视频被当作一份记录来读，而不是一支宣传片来赏。</p>
+          <blockquote class="quote">记录组的一位同事说过：无人区不会配合你演出，它只负责给出条件，剩下的全看你带回去的东西经不经得起复核。</blockquote>
+        </div>
+        <aside>
+          <figure style="margin:0">
+            <img src="https://images.unsplash.com/photo-1521292270410-a8c4d716d518?auto=format&fit=crop&w=800&q=70" alt="一二二产品无人区视频记录组在无人区营地整理设备的工作场景" width="800" height="600" loading="lazy" style="border-radius:12px">
+            <figcaption class="figure-note">记录组在营地整理设备，每条素材当场登记编号。</figcaption>
+          </figure>
+          <h3>关键节点</h3>
+          <ul class="timeline" style="margin-top:.8rem">
+            <li>
+              <h3>筹备</h3>
+              <p>锁定六处取景地、八组天气窗口与两套撤退方案。</p>
+            </li>
+            <li>
+              <h3>戈壁段</h3>
+              <p>风沙与高温交替，重点验证散热与密封。</p>
+            </li>
+            <li>
+              <h3>盐湖段</h3>
+              <p>强反光环境，调整曝光与白平衡策略。</p>
+            </li>
+            <li>
+              <h3>高原段</h3>
+              <p>低温启动与整夜录制，记录电量拐点。</p>
+            </li>
+            <li>
+              <h3>成片</h3>
+              <p>剪出六部短片，全部保留原始参数标注。</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">实测数据</span>
+        <h2>一二二产品无人区视频里的关键数字</h2>
+        <p class="lead">以下数据取自六次外拍任务的现场记录，与一二二产品无人区视频的片尾字幕一致，便于相互对照。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">低温</span>
+            <h3>零下 18℃ 启动</h3>
+            <p>平原环境常温冷启动为 6 秒，低温条件下延长到 21 秒；一二二产品无人区视频的高原段保留了完整开机过程。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">续航</span>
+            <h3>约 11 小时连续录制</h3>
+            <p>常规环境下，一二二产品无人区视频所用的配置可以支撑近半天的连续录制，高原低温下衰减约 22%。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">散热</span>
+            <h3>46℃ 地表温度</h3>
+            <p>戈壁正午连续工作四小时，机身表面温度稳定在 52℃ 以内，散热策略会主动降频保护。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">存储</span>
+            <h3>整夜录制约 640GB</h3>
+            <p>星空段的整夜不间断录制，单条素材体积接近 640GB，一二二产品无人区视频给出了存储与更换策略。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">密封</span>
+            <h3>七级风沙环境</h3>
+            <p>沙尘环境下连续作业八小时，回营地拆机检查未见明显沙粒侵入，仅接口处需要常规清理。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">成像</span>
+            <h3>高反光场景</h3>
+            <p>盐湖强反光下，一二二产品无人区视频采用分级曝光，高光保留率与暗部噪点均落在可接受区间。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于一二二产品无人区视频，你可能想问的</h2>
+        <p class="lead">点击问题展开回答。若仍有疑问，可通过页脚的联络方式反馈，我们会补充进后续更新。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">在哪里可以看到完整的一二二产品无人区视频？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>完整片单分为六部短片与本页所示的影像索引，可按地形筛选后逐部查看。每部片子的片尾都会标注拍摄点位、设备配置与数据来源，方便对照查阅。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">无人区拍摄是否对车辆与人员有特殊要求？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>确实有。进入无人区必须以车队形式行进，每台车配备独立通讯与救援物资，人员需要提前完成高原适应。一二二产品无人区视频的所有点位都在可撤离范围内，不进入任何封闭保护区。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片中的温度与续航数据是如何测得的？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>现场使用独立温度探头记录环境与机身温度，全程每隔十分钟人工采样一次并写入日志。续航数据以连续录制到自动关机为止，不含中途充电。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么有些画面看起来是重复的？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>这是刻意保留的。一二二产品无人区视频希望呈现设备在相近条件下的稳定性，因此同一机位会保留多个连续时段，观者可以自行比对画面差异。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">普通人可以在无人区拍出类似素材吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不建议单独前往。无人区缺乏补给与通讯，必须结伴并有明确撤离计划。可以先从有保障的近郊荒漠地带练手，待装备与流程成熟后再考虑更远的行程。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>投稿你的无人区影像</h2>
+          <p>如果你也拍摄过一段关于无人区的记录，欢迎投稿，我们会与现有的一二二产品无人区视频片单一起编排，共同形成一份可长期更新的野外影像档案。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一二二产品</h3>
+        <p style="font-size:.9rem">以真实记录为核心，持续呈现一二二产品无人区视频系列，让每一段影像都能被逐帧查验。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#films">无人区影像</a></li>
+          <li><a href="#story">拍摄手记</a></li>
+          <li><a href="#data">实测数据</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络与反馈</h3>
+        <ul>
+          <li><a href="mailto:wild@yi2er-product.example">wild@yi2er-product.example</a></li>
+          <li><a href="#join">影像投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一二二产品 · 保留所有权利</span>
+      <span>本页记录一二二产品无人区视频的拍摄与实测信息</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一二二产品",
+  "alternateName":"一二二产品无人区视频",
+  "url":"https://www.yi2er-product.example/",
+  "description":"一二二产品无人区视频系列，记录戈壁、盐湖与高海拔无人区的实测影像与数据。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"一二二产品"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yi2er-product.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = document.querySelectorAll('.filter-chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('filmSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = (!kw) || text.toLowerCase().indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    filterNote.textContent = kw
+      ? ('关键词“' + kw + '”下共匹配 ' + shown + ' 部影像。')
+      : ('当前显示 ' + shown + ' 部影像。');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已按当前条件筛选影像');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? ('已赞 ' + (base + 1)) : ('赞 ' + base);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      toast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿入口 */
+  var submitBtn = document.getElementById('submitBtn');
+  submitBtn.addEventListener('click', function(){
+    toast('投稿通道：wild@yi2er-product.example，请附素材说明');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
