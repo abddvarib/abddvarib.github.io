@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精7777_国精7777官方_国精7777平台</title>
+<meta name="description" content="国精7777官方平台介绍：深耕研发制造与品质服务，提供环保、耐用、智能的整体解决方案，适合家庭与商业场景。" />
+<meta name="keywords" content="国精7777,国精7777官方,国精7777平台">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e6f6b;
+  --brand-2:#14a39b;
+  --brand-3:#0b4f4c;
+  --ink:#17262b;
+  --ink-2:#3f5560;
+  --line:#dde7e6;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --amber:#d9822b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(11,79,76,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--brand-3);margin:0 0 .6rem}
+h1{font-size:clamp(1.7rem,4.5vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:1.08rem}
+p{margin:.5rem 0 1rem;color:var(--ink-2)}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* 顶栏 */
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.5rem 1rem;z-index:99}
+.skip:focus{left:8px}
+.topbar{
+  background:linear-gradient(120deg,var(--brand-3),var(--brand) 60%,var(--brand-2));
+  color:#eafaf8;position:sticky;top:0;z-index:50;
+  box-shadow:0 4px 18px rgba(11,79,76,.22);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.12rem;color:#fff;letter-spacing:.6px;display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.75rem;height:.75rem;border-radius:50%;background:#8be2d8;display:inline-block}
+.nav-links{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:#d9f5f1;font-size:.95rem;padding:.35rem .2rem;border-radius:6px;transition:color .2s,background .2s}
+.nav-links a:hover,.nav-links a:focus{color:#fff;background:rgba(255,255,255,.14);text-decoration:none}
+.nav-links a[aria-current="true"]{color:#fff;box-shadow:inset 0 -2px 0 #8be2d8}
+.burger{display:none;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer}
+.burger:focus-visible{outline-color:#fff}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,#e8f6f4,#f4f9f9 70%);padding:clamp(2rem,5vw,4rem) 0 2.5rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.badge{display:inline-block;background:#d8f2ee;color:var(--brand-3);border:1px solid #b6e5dd;font-size:.82rem;padding:.22rem .7rem;border-radius:999px;margin-bottom:.9rem;font-weight:600}
+.hero p.lead{font-size:1.05rem;color:#33555c;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-block;border-radius:12px;padding:.68rem 1.35rem;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(14,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-3);border-color:#bfe2dd}
+.btn-ghost:hover,.btn-ghost:focus{background:#eaf8f6;color:var(--brand-3);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat small{color:#5c747c;font-size:.82rem}
+
+/* 通用 section */
+section{padding:clamp(2rem,4.5vw,3.4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head p{font-size:1rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe2dd}
+.card h3{margin-top:.2rem}
+.card .ico{width:2.4rem;height:2.4rem;border-radius:10px;background:#e6f6f4;color:var(--brand);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.7rem}
+.tagline{color:#5b7a82;font-size:.86rem;letter-spacing:.3px}
+
+/* 产品/方案 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.searchbox{display:flex;gap:.5rem;flex-wrap:wrap}
+.searchbox input{border:1px solid #c9dedb;border-radius:10px;padding:.55rem .9rem;min-width:min(260px,72vw);font-size:.95rem;color:var(--ink);background:#fff}
+.searchbox input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(20,163,155,.18)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid #c9dedb;color:var(--brand-3);border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.tile:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.tile img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tile .body{padding:1.05rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.tile .body h3{margin:0;font-size:1.02rem}
+.tile .body p{font-size:.92rem;margin:0}
+.tile .meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:#5c747c}
+.meta .pill{background:#eef7f6;border:1px solid #d6ebe8;border-radius:999px;padding:.1rem .55rem}
+.empty{padding:1.5rem;text-align:center;color:#5c747c;background:#fff;border:1px dashed #c9dedb;border-radius:var(--radius);display:none}
+.empty.show{display:block}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #cfe7e4;padding-left:1.2rem}
+.timeline li{position:relative;padding-bottom:1.35rem}
+.timeline li::before{content:"";position:absolute;left:-1.55rem;top:.4rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 3px #e3f5f2}
+.timeline time{font-style:normal;font-weight:700;color:var(--brand);font-size:.9rem;display:block}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;margin-bottom:.7rem;transition:border-color .2s}
+.faq details[open]{border-color:#bfe2dd;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-3);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{font-size:.94rem;margin:.6rem 0 0}
+
+/* 互动条 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem}
+.ibtn{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid #c9dedb;border-radius:999px;padding:.45rem .95rem;font-size:.9rem;cursor:pointer;color:var(--brand-3);transition:.2s}
+.ibtn:hover{border-color:var(--brand-2);background:#f0fbf9}
+.ibtn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* CTA & 页脚 */
+.cta{background:linear-gradient(120deg,var(--brand-3),var(--brand));color:#e9faf8;border-radius:20px;padding:clamp(1.6rem,3.5vw,2.6rem);display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between}
+.cta h2{color:#fff;margin-bottom:.3rem}
+.cta p{color:#c9ece8;margin:0;max-width:34em}
+.cta .btn-primary{background:#fff;color:var(--brand-3);box-shadow:none}
+.cta .btn-primary:hover{background:#d9f5f1;color:var(--brand-3)}
+footer{background:#102f33;color:#c3dcd9;padding:2.4rem 0 1.4rem;margin-top:2rem}
+footer a{color:#a9dcd6}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.35rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid #1e4a4e;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb6b2;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* 回到顶部 & Toast */
+.totop{position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(14,111,107,.4);opacity:0;visibility:hidden;transition:.25s;z-index:60}
+.totop.show{opacity:1;visibility:visible}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#102f33;color:#eaf8f6;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;opacity:0;visibility:hidden;transition:.25s;z-index:70;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 模态 */
+.modal{position:fixed;inset:0;background:rgba(10,34,36,.6);display:none;align-items:center;justify-content:center;padding:1rem;z-index:80}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:min(520px,94vw);width:100%;padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin-top:0}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid #c9dedb;border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.95rem;margin-bottom:.7rem}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(20,163,155,.16)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:var(--brand-3);flex-direction:column;gap:0;padding:.4rem 0;display:none;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+  .nav-links.open{display:flex}
+  .nav-links li a{display:block;padding:.8rem 1.2rem;border-radius:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+  .stat b{font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>国精7777</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navlinks">
+        <li><a href="#about">关于国精7777</a></li>
+        <li><a href="#solutions">精选方案</a></li>
+        <li><a href="#craft">工艺与品质</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="about">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">国精7777 官方品牌站点</span>
+        <h1>国精7777：以品质为核心的制造与服务体系</h1>
+        <p class="lead">国精7777 专注材料工艺、结构设计与智能应用的长期投入，围绕家庭居住、商业空间与公共场景，提供可验证、可追溯、可维护的整体方案。我们相信真正的好产品来自稳定的工序、诚实的参数与近乎苛刻的自检流程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看精选方案</a>
+          <a class="btn btn-ghost" href="#contact">预约顾问沟通</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>18 年</b><small>工艺积累</small></div>
+          <div class="stat"><b>40+</b><small>合作供应链</small></div>
+          <div class="stat"><b>96%</b><small>复购与转介绍</small></div>
+          <div class="stat"><b>72 小时</b><small>常见问题响应</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=70" alt="国精7777 团队在现代空间内检视材料与设计方案" loading="lazy" width="1000" height="667">
+      </figure>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>国精7777 的三项坚持</h2>
+        <p>从选材、打样到交付与维护，我们把复杂的工程细节交给标准流程，把选择权与知情权留给用户，让每一次决策都有依据。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>材料可追溯</h3>
+          <p>每一批原料都对应独立批次编号与检测记录，环保等级、耐候数据、承重表现逐项留档，用户可按编号核对核心指标。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>工序可复现</h3>
+          <p>国精7777 将经验转化为参数，关键工位的温度、压力与时长均有区间控制，减少批次差异，让交期与品质同时稳定。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>服务可延续</h3>
+          <p>交付不是终点。日常维护建议、部件更换周期与巡检提醒形成长期档案，让使用体验在五到十年后依然在线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选方案与服务</h2>
+        <p>按场景浏览国精7777 的常见组合。输入关键词可即时筛选，标签用于快速定位需求类型。</p>
+      </div>
+      <div class="toolbar">
+        <div class="searchbox">
+          <label for="search" class="tagline" style="align-self:center">搜索方案：</label>
+          <input id="search" type="search" placeholder="如：家居、商业、维护…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按类型筛选方案">
+          <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="家居" aria-pressed="false">家居</button>
+          <button class="chip" data-tag="商业" aria-pressed="false">商业空间</button>
+          <button class="chip" data-tag="公共" aria-pressed="false">公共场景</button>
+          <button class="chip" data-tag="服务" aria-pressed="false">维护服务</button>
+        </div>
+      </div>
+      <div class="grid-3" id="tiles">
+        <article class="tile" data-tags="家居 服务">
+          <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=760&q=70" alt="国精7777 家居整装材料组合的样板展示" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>家居整装材料组合</h3>
+            <p>针对小户型与改善型户型的不同动线，提供板材、五金与饰面的成套搭配，兼顾耐潮与易清洁表现。</p>
+            <div class="meta"><span class="pill">家居</span><span class="pill">交付周期 15 天</span></div>
+          </div>
+        </article>
+        <article class="tile" data-tags="商业 家居">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=760&q=70" alt="国精7777 为办公空间提供的隔断与照明配套" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>办公与门店空间配套</h3>
+            <p>轻量化隔断、耐磨地面前沿、柔和照明三项联动，降低后期翻新频率，适合高频使用的门店与办公场景。</p>
+            <div class="meta"><span class="pill">商业</span><span class="pill">现场勘测</span></div>
+          </div>
+        </article>
+        <article class="tile" data-tags="公共 服务">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=760&q=70" alt="国精7777 公共空间设施的耐候结构细节" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>公共场景耐候结构</h3>
+            <p>面向人流密集与户外暴露环境的加固方案，强调抗风压、防滑与清洁维护效率，配套年度巡检建议。</p>
+            <div class="meta"><span class="pill">公共</span><span class="pill">抗候测试</span></div>
+          </div>
+        </article>
+        <article class="tile" data-tags="服务 家居">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=760&q=70" alt="国精7777 技术人员进行定期维护检查" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>年度巡检与焕新服务</h3>
+            <p>按使用强度制定巡检节点，记录磨损与松动部位，同步给出局部焕新的成本与工期预估，减少整体更换支出。</p>
+            <div class="meta"><span class="pill">服务</span><span class="pill">按年计费</span></div>
+          </div>
+        </article>
+        <article class="tile" data-tags="商业 公共">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=760&q=70" alt="国精7777 商业空间中的成品展示与样品柜" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>样品展示与打样验证</h3>
+            <p>先做小批量样板，确认颜色、手感与拼缝效果后再进入批量生产，避免返工，也让沟通成本明显下降。</p>
+            <div class="meta"><span class="pill">商业</span><span class="pill">小批量打样</span></div>
+          </div>
+        </article>
+        <article class="tile" data-tags="家居 公共">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=760&q=70" alt="国精7777 展示的环保板材与饰面样本" loading="lazy" width="760" height="475">
+          <div class="body">
+            <h3>环保饰面与配件选型</h3>
+            <p>关注低气味、耐刮擦与色差控制，依据空间采光与使用频率推荐组合，兼顾环保指标与长期观感。</p>
+            <div class="meta"><span class="pill">家居</span><span class="pill">环保等级</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有找到匹配的方案，换一个关键词试试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>工艺与品质：国精7777 的关键节点</h2>
+        <p>我们把品质拆解成可检查的环节。以下时间线呈现一个典型项目从需求梳理到交付后的完整路径。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li><time>第 1 周 · 需求梳理</time>明确空间使用频率、清洁方式与预算边界，识别必须优先解决的问题，形成一页纸的共识文档。</li>
+          <li><time>第 2 周 · 样品打样</time>提供两到三套可选材质与颜色组合，实样比对后再做决定，避免仅凭图片判断产生的偏差。</li>
+          <li><time>第 3—4 周 · 批量生产</time>关键工位执行参数记录，抽检项目包括含水率、平整度与拼缝误差，结果与批次一同归档。</li>
+          <li><time>交付后 · 长期维护</time>建立使用档案，按使用强度提醒巡检节点，配件更换有明确周期与价格区间。</li>
+        </ol>
+        <div>
+          <article class="card" style="margin-bottom:1.2rem">
+            <h3>参数透明，减少沟通成本</h3>
+            <p>国精7777 在方案阶段即给出材料等级、承重区间与预计使用寿命，用户可据此判断是否匹配真实需求，而不是被动接受模糊承诺。</p>
+          </article>
+          <article class="card">
+            <h3>稳定交付，兼顾细节</h3>
+            <p>项目全程由固定负责人跟进，从勘测到安装的交接均有书面确认；对拼缝、收边与五金铰接等易被忽略的部位单独复核，减少后期返修。</p>
+          </article>
+        </div>
+      </div>
+      <div class="interact">
+        <button class="ibtn" id="like" aria-pressed="false">👍 喜欢 <span id="likeCount">128</span></button>
+        <button class="ibtn" id="fav" aria-pressed="false">★ 收藏此页</button>
+        <button class="ibtn" id="copy">🔗 复制链接</button>
+        <button class="ibtn" id="openAuthor">👤 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>行业资讯与观察</h2>
+        <p>围绕材料迭代、施工方式与维护成本，整理与国精7777 实践相关的观察记录。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">2026 年 11 月</span>
+          <h3>环保指标正在成为选材前置项</h3>
+          <p>越来越多用户在下单前主动询问气味与释放标准。国精7777 建议在签单前索取批次检测记录，并把环保要求写入合同附页，后期追溯更顺畅。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">2026 年 9 月</span>
+          <h3>小批量打样为何能省钱</h3>
+          <p>先打样后批量的做法在商业空间尤其明显：颜色与拼缝一旦确认，批量阶段的返工率显著下降，整体工期反而更可控。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">2026 年 7 月</span>
+          <h3>维护成本应计入初始决策</h3>
+          <p>把五年的清洁、维修与更换费用纳入对比，往往能看出方案差异。国精7777 在报价阶段提供维护预算参考区间，帮助用户做长期判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>以下是关于国精7777 服务与流程的高频问题，点击可展开查看详细回答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>国精7777 的方案适合哪些使用场景？</summary>
+          <p>覆盖家庭居住空间、商业门店与办公场所、公共区域等常见场景。不同场景在耐磨、耐潮与承重上的要求不同，我们会先确认使用强度，再推荐对应等级的材料组合。</p>
+        </details>
+        <details>
+          <summary>从咨询到交付大概需要多久？</summary>
+          <p>常规家居方案约 15 至 25 天，商业空间视面积与现场条件而定。打样阶段通常需要 3 至 5 天，建议提前沟通时间安排，避免与现场施工冲突。</p>
+        </details>
+        <details>
+          <summary>如何核对材料的环保与质量信息？</summary>
+          <p>每批材料对应独立批次编号，国精7777 可提供检测记录要点，包括环保等级、含水率与平整度数据。用户也可在验收时对样品与到货批次进行外观比对。</p>
+        </details>
+        <details>
+          <summary>交付之后还有哪些服务？</summary>
+          <p>我们按使用强度建议巡检节点，提供磨损检查、五金紧固与局部焕新建议。配件更换有明确的周期参考与价格区间，不强制捆绑套餐。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>与国精7777 顾问聊聊你的空间</h2>
+          <p>告诉我们面积、使用场景与预算区间，我们会给出可执行的方案建议与时间安排，不做模糊承诺。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openContact">预约沟通</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国精7777</h4>
+        <p style="color:#a9c9c6;font-size:.9rem">以稳定的工序、诚实的参数与长期的服务，做好每一件与空间相关的事。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于国精7777</a></li>
+          <li><a href="#solutions">精选方案</a></li>
+          <li><a href="#craft">工艺与品质</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系渠道</h4>
+        <ul>
+          <li>咨询热线：400-7777-024</li>
+          <li>工作时间：周一至周六 9:00—18:00</li>
+          <li>服务区域：全国主要城市</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国精7777 官方品牌站</span>
+      <span>本页内容用于了解国精7777 的服务与流程</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">关于内容作者</h3>
+    <p>国精7777 内容团队，由工艺、结构与服务三个方向的人员共同维护，负责整理方案说明、参数口径与维护建议。</p>
+    <p>内容更新周期为每月一次，如发现数据与实物不一致，可通过站点联系方式反馈，我们会在核对后修正。</p>
+    <button class="btn btn-primary" id="closeAuthor">知道了</button>
+  </div>
+</div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal-box">
+    <h3 id="contactTitle">预约沟通</h3>
+    <label for="cName" class="tagline">称呼</label>
+    <input id="cName" type="text" placeholder="请输入您的称呼">
+    <label for="cInfo" class="tagline">需求简述</label>
+    <textarea id="cInfo" rows="3" placeholder="面积、使用场景、预算区间等"></textarea>
+    <button class="btn btn-primary" id="submitContact">提交</button>
+    <button class="ibtn" id="closeContact" style="margin-left:.4rem">关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国精7777",
+  "alternateName":"国精7777官方",
+  "url":"https://www.guojing7777.example/",
+  "description":"国精7777 官方品牌站点，提供材料工艺、结构设计与智能应用相关的整体解决方案与长期维护服务。",
+  "foundingDate":"2008",
+  "areaServed":"中国",
+  "slogan":"以品质为核心的制造与服务体系"
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),navlinks=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',String(open));
+  });
+  navlinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput=document.getElementById('search'),
+      chips=document.querySelectorAll('#chips .chip'),
+      tiles=Array.prototype.slice.call(document.querySelectorAll('#tiles .tile')),
+      empty=document.getElementById('empty'),
+      activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase(),shown=0;
+    tiles.forEach(function(t){
+      var tags=t.getAttribute('data-tags')||'';
+      var text=(t.textContent+' '+tags).toLowerCase();
+      var okTag=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var okQ=(!q)||text.indexOf(q)>-1;
+      var show=okTag&&okQ;
+      t.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      c.classList.add('active');c.setAttribute('aria-pressed','true');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  var like=document.getElementById('like'),likeCount=document.getElementById('likeCount');
+  like.addEventListener('click',function(){
+    var on=like.getAttribute('aria-pressed')!=='true';
+    like.setAttribute('aria-pressed',String(on));
+    likeCount.textContent=String(parseInt(likeCount.textContent,10)+(on?1:-1));
+  });
+
+  // 收藏
+  var fav=document.getElementById('fav');
+  fav.addEventListener('click',function(){
+    var on=fav.getAttribute('aria-pressed')!=='true';
+    fav.setAttribute('aria-pressed',String(on));
+    fav.textContent=on?'★ 已收藏':'★ 收藏此页';
+    toast(on?'已加入收藏，感谢你的关注。':'已取消收藏。');
+  });
+
+  // Toast
+  var toastEl=document.getElementById('toast'),timer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 复制链接
+  document.getElementById('copy').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板。');},function(){toast('当前浏览器不支持自动复制，请手动复制地址栏链接。');});
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接。');
+    }
+  });
+
+  // 作者弹窗
+  var authorModal=document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click',function(){authorModal.classList.add('show');});
+  document.getElementById('closeAuthor').addEventListener('click',function(){authorModal.classList.remove('show');});
+  authorModal.addEventListener('click',function(e){if(e.target===authorModal)authorModal.classList.remove('show');});
+
+  // 预约弹窗
+  var contactModal=document.getElementById('contactModal');
+  document.getElementById('openContact').addEventListener('click',function(){contactModal.classList.add('show');});
+  document.getElementById('closeContact').addEventListener('click',function(){contactModal.classList.remove('show');});
+  document.getElementById('submitContact').addEventListener('click',function(){
+    var name=document.getElementById('cName').value.trim();
+    if(!name){toast('请先填写称呼，方便我们与你联系。');return;}
+    contactModal.classList.remove('show');
+    document.getElementById('cName').value='';
+    document.getElementById('cInfo').value='';
+    toast('已收到你的预约信息，国精7777 顾问将尽快联系你。');
+  });
+  contactModal.addEventListener('click',function(e){if(e.target===contactModal)contactModal.classList.remove('show');});
+
+  // 回到顶部
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navA=document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navA.forEach(function(a){
+            a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
